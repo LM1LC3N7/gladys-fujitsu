@@ -137,3 +137,5 @@ the library of the Home Assistant `fujitsu_fglair` integration, and
 [pyfujitseu](https://github.com/Mmodarre/pyfujitsu) (MIT), cross-checked with
 [homebridge-fujitsu-hvac](https://github.com/hycken/homebridge-fujitsu-hvac)
 (MIT). See the NOTICE file of the repository.
+
+Airstage and FGLair are trademarks of GENERAL Inc.; Fujitsu is a trademark of its respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by GENERAL Inc. (Fujitsu General).

@@ -163,6 +163,7 @@ up to date at the end of every milestone.
   (keyed by the install id), never the password; a refused password is never
   retried automatically; the Airstage `deviceToken` is generated once per
   installation in the shape of the plugin's.
+- 2026-12-08 — Logo: not taken (introuvable); https://www.generalww.com/global/ (ex fujitsu-general.com) header and https://www.generalww.com/brand/en/ show only the GENERAL company wordmark, no Airstage or FGLair logo; airstage.com is a parked lander; terms https://www.generalww.com/global/terms/index.html (general clause only, no logo clause) name GENERAL Inc. as owner of the site and show 'FGLair™ app'; Fujitsu mark owner not read, so 'its respective owner'.
 
 ## Next patch (review minmax-cvc-r1, minors)
 

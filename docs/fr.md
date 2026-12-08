@@ -147,3 +147,5 @@ FGLair vient de [ayla-iot-unofficial](https://github.com/rewardone/ayla-iot-unof
 [pyfujitseu](https://github.com/Mmodarre/pyfujitsu) (MIT), recoupés avec
 [homebridge-fujitsu-hvac](https://github.com/hycken/homebridge-fujitsu-hvac)
 (MIT). Voir le fichier NOTICE du dépôt.
+
+Airstage et FGLair sont des marques de GENERAL Inc. ; Fujitsu est une marque de son titulaire. Cette intégration est non officielle, sans lien avec GENERAL Inc. (Fujitsu General) ni approuvée par GENERAL Inc.

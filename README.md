@@ -105,3 +105,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0.
+
+Airstage and FGLair are trademarks of GENERAL Inc.; Fujitsu is a trademark of its respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by GENERAL Inc. (Fujitsu General).
